@@ -70,6 +70,11 @@ VALUES(3,'La Fnaf2 pelicula',160,20,2,'18:00:00','ficción');
 INSERT INTO reserva(id_reserva,id_socio,id_proyeccion,pagada)
 VALUES(1,3,2,true);
 INSERT INTO reserva(id_reserva,id_socio,id_proyeccion,fecha_reserva,valoracion,pagada)
-VALUES(2,4,3,'2026-12-15',5,true)
-
+VALUES(2,4,3,'2026-12-15',5,true);
+INSERT INTO reserva(id_reserva,id_socio,id_proyeccion,fecha_reserva,valoracion,pagada)
+VALUES(3,1,1,'2026-12-10',7,true);
+INSERT INTO reserva(id_reserva,id_socio,id_proyeccion,fecha_reserva,valoracion,pagada)
+VALUES(4,4,1,'2026-12-08',7,true);
+INSERT INTO reserva(id_reserva,id_socio,id_proyeccion,fecha_reserva,valoracion,pagada)
+VALUES(5,4,2,'2026-12-09',7,true)
 
