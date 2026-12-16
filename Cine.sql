@@ -1,9 +1,10 @@
+-- primer ejercicio
 DROP DATABASE IF EXISTS bae_cineclub;
 CREATE DATABASE IF NOT EXISTS bae_cineclub
 CHARACTER SET utf8mb4
 COLLATE utf8mb4_0900_as_cs;
 USE bae_cineclub;
-
+-- 2 ejercicio
 CREATE TABLE sala(
     id_sala INT,
     nombre VARCHAR(60),
@@ -47,7 +48,7 @@ CREATE TABLE reserva(
     CONSTRAINT fk_socio_reserva FOREIGN KEY(id_socio) REFERENCES socio(id_socio),
     CONSTRAINT fk_proyeccion_reserva FOREIGN KEY(id_proyeccion) REFERENCES proyeccion(id_proyeccion)
 ) ENGINE = InnoDB;
-
+-- 3 ejercicio
 INSERT INTO sala(id_sala,nombre,aforo,accesible)
 VALUES(1,'PACO_FIESTAS',50,TRUE);
 INSERT INTO sala(id_sala,nombre,aforo,accesible)
@@ -60,9 +61,15 @@ INSERT INTO socio(id_socio,carnet,nombre,email,telefono,fecha_alta)
 VALUES(3,'74422888J','Marie','uranio64@gmail.com','444444444','2022-12-12');
 INSERT INTO socio(id_socio,carnet,nombre,email,telefono,fecha_alta)
 VALUES(4,'58833444M','Stephen','agujeronegro01@gmail.com','555555555','2022-12-20');
-INSERT INTO proyeccion(id_proyeccion,titulo,duracion,precio,inicio,genero)
-VALUES(1,'One piece: film red',150,10,'14:00:00','animación');
-INSERT INTO proyeccion(id_proyeccion,titulo,duracion,precio,inicio,genero)
-VALUES(2,'La Fnaf pelicula',140,20,'15:00:00','ficcion')
+INSERT INTO proyeccion(id_proyeccion,titulo,duracion,precio,id_sala,inicio,genero)
+VALUES(1,'One piece: film red',150,10,1,'14:00:00','animación');
+INSERT INTO proyeccion(id_proyeccion,titulo,duracion,precio,id_sala,inicio,genero)
+VALUES(2,'La Fnaf pelicula',140,20,2,'15:00:00','ficción');
+INSERT INTO proyeccion(id_proyeccion,titulo,duracion,precio,id_sala,inicio,genero)
+VALUES(3,'La Fnaf2 pelicula',160,20,2,'18:00:00','ficción');
+INSERT INTO reserva(id_reserva,id_socio,id_proyeccion,pagada)
+VALUES(1,3,2,true);
+INSERT INTO reserva(id_reserva,id_socio,id_proyeccion,fecha_reserva,valoracion,pagada)
+VALUES(2,4,3,'2026-12-15',5,true)
 
 
