@@ -13,4 +13,10 @@ d)Empleado(ID_EMPLEADO,nombre,cod_dep)
 Departamento(COD_DEP,nombre_dep,sede)
 3º
 a)cumple la 1FN
-b)id_incidencia,cod_cliente,cod_tecnico
+b)id_incidencia
+c)cumple con las 3FN
+4º
+a)cumple la 2FN
+b)id_factura
+c)2FN porque todos los atributos dependen completamente de la clave
+d)
